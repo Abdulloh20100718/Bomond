@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madiyev Salon - Professional Depilatsiya va Manikyur Xizmatlari</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Madiyev Salon</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Bosh sahifa</a></li>
+                <li><a href="services.html" class="nav-link" data-translate="nav-services">Xizmatlar</a></li>
+                <li><a href="masters.html" class="nav-link" data-translate="nav-masters">Mutaxassislar</a></li>
+                <li><a href="gallery.html" class="nav-link" data-translate="nav-gallery">Galereya</a></li>
+                <li><a href="booking.html" class="nav-link" data-translate="nav-booking">Bron qilish</a></li>
+                <li><a href="contact.html" class="nav-link" data-translate="nav-contact">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">UZ</span>
+                    </button>
+                </div>
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     Hero Section 
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-particles"></div>
+        </div>
+        <div class="hero-content animate-fade-up">
+            <h1 class="hero-title" data-translate="hero-title">Professional Depilatsiya va Manikyur Xizmatlari</h1>
+            <p class="hero-subtitle" data-translate="hero-subtitle">Zamonaviy texnologiyalar, professional mutaxassislar va maksimal qulaylik</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="1000">0</span>
+                    <span class="stat-label" data-translate="stat-clients">Mamnun mijozlar</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label" data-translate="stat-experience">Yillik tajriba</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="25">0</span>
+                    <span class="stat-label" data-translate="stat-services">Xizmat turlari</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="booking.html" class="btn btn-primary pulse-animation" data-translate="hero-book">Bron qilish</a>
+                <a href="services.html" class="btn btn-secondary" data-translate="hero-services">Xizmatlar</a>
+            </div>
+        </div>
+        <div class="hero-image animate-slide-right">
+            <img src="Bomond.webp" alt="Salon Interior">
+            <div class="floating-elements">
+                <div class="floating-icon" style="--delay: 1s">✨</div>
+                <div class="floating-icon" style="--delay: 2s">💫</div>
+                <div class="floating-icon" style="--delay: 3s">⭐</div>
+            </div>
+        </div>
+    </section>
+
+     Quick Services Preview 
+    <section class="quick-services">
+        <div class="container">
+            <h2 class="section-title" data-translate="services-page-title">Bizning Xizmatlar</h2>
+            <div class="services-preview">
+                <div class="service-preview-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 data-translate="quick-depilation-title">Depilatsiya</h3>
+                    <p data-translate="quick-depilation-desc">Dilbar Madiyeva - Professional depilatsiya mutaxassisi</p>
+                    <a href="masters.html" class="btn btn-outline" data-translate="btn-details">Batafsil</a>
+                </div>
+                <div class="service-preview-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3 data-translate="quick-manicure-title">Manikyur</h3>
+                    <p data-translate="quick-manicure-desc">Madina Mavlyanova - Manikyur va pedikyur mutaxassisi</p>
+                    <a href="masters.html" class="btn btn-outline" data-translate="btn-details">Batafsil</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     About Section 
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title" data-translate="about-title">Madiyev Salon Haqida</h2>
+                    <p data-translate="about-description">Bizning salon - bu professional depilatsiya, manikyur va pedikyur xizmatlarini taklif etuvchi zamonaviy go'zallik markazi. Biz har bir mijozga individual yondashuv va yuqori sifatli xizmat ko'rsatishga e'tibor beramiz.</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>Sertifikatlangan mutaxassislar</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Steril va xavfsiz</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Tabiiy materiallar</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Tez va sifatli</span>
+                        </div>
+                    </div>
+                    <a href="masters.html" class="btn btn-primary" data-translate="about-btn">Mutaxassislar bilan tanishing</a>
+                </div>
+                <div class="about-image">
+                    <img src="stol.jpg" alt="Salon Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madiyev Salon</h3>
+                    <p data-translate="footer-description">Professional depilatsiya, manikyur va pedikyur xizmatlari. Sifat va maxfiylik kafolati.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/MaDiNa273" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-links">Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="masters.html">Mutaxassislar</a></li>
+                        <li><a href="booking.html">Bron qilish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-services">Xizmatlar</h4>
+                    <ul>
+                        <li><a href="services.html">Oyoq depilatsiyasi</a></li>
+                        <li><a href="services.html">Manikyur</a></li>
+                        <li><a href="services.html">Pedikyur</a></li>
+                        <li><a href="services.html">Yuz depilatsiyasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 788 11 61</p>
+                    <p><i class="fab fa-telegram"></i> @MaDiNa273</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mirzo Ulug'bek, Toshkent</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer-copyright">&copy; 2024 Madiyev Salon. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+     Scroll to Top Button 
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Madiyev Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Madiyev Salon</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                <li><a href="services.html" class="nav-link">Xizmatlar</a></li>
+                <li><a href="masters.html" class="nav-link">Mutaxassislar</a></li>
+                <li><a href="gallery.html" class="nav-link">Galereya</a></li>
+                <li><a href="booking.html" class="nav-link">Bron qilish</a></li>
+                <li><a href="contact.html" class="nav-link active">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">UZ</span>
+                    </button>
+                </div>
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     Page Header 
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="contact-page-title">Kontakt</h1>
+            <p data-translate="contact-page-subtitle">Biz bilan bog'laning va savollaringizni bering</p>
+        </div>
+    </section>
+
+     Contact Section 
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="contact-address-title">Manzil</h4>
+                            <p data-translate="contact-address">Toshkent Shahar, Mirzo Ulug'bek tumani, Buyuk Ipak Yo'li 103-uy</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="contact-phone-title">Telefon</h4>
+                            <p>+998 90 123 45 67</p>
+                            <small>Har kuni 09:00 dan 19:00 gacha</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <h4>Telegram</h4>
+                            <p>@MaDiNa273</p>
+                            <small>Tezkor javob olish uchun</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-translate="contact-hours-title">Ish vaqti</h4>
+                            <p data-translate="contact-hours">Dushanba - Yakshanba: 09:00 - 19:00</p>
+                            <small>Dam olish kunlari yo'q</small>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h4>Maxfiylik</h4>
+                            <p>100% maxfiy va xavfsiz xizmat</p>
+                            <small>Shaxsiy ma'lumotlar himoyalangan</small>
+                        </div>
+                    </div>
+
+                     Quick Actions 
+                    <div class="quick-actions">
+                        <h4>Tezkor harakatlar</h4>
+                        <div class="action-buttons">
+                            <a href="tel:+998901234567" class="action-btn">
+                                <i class="fas fa-phone"></i>
+                                <span>Qo'ng'iroq qilish</span>
+                            </a>
+                            <a href="https://t.me/MaDiNa273" class="action-btn">
+                                <i class="fab fa-telegram"></i>
+                                <span>Telegram</span>
+                            </a>
+                            <a href="booking.html" class="action-btn">
+                                <i class="fas fa-calendar"></i>
+                                <span>Bron qilish</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <iframe 
+                        src="https://yandex.uz/map-widget/v1/?um=constructor%3A7b1234567890abcdef&amp;source=constructor"
+                        width="100%" 
+                        height="500" 
+                        frameborder="0"
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                    <div class="map-overlay">
+                        <div class="map-info">
+                            <h4>Madiyev Salon</h4>
+                            <p>Buyuk Ipak Yo'li 103-uy</p>
+                            <p>Mirzo Ulug'bek tumani</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             FAQ Section 
+            <div class="faq-section">
+                <h2 class="section-title" data-translate="faq-title">Tez-tez so'raladigan savollar</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4 data-translate="faq-q1">Bron qilish qanday amalga oshiriladi?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p data-translate="faq-a1">Bron qilish uchun saytdagi "Bron qilish" bo'limiga o'ting yoki to'g'ridan-to'g'ri @MaDiNa273 Telegram kanaliga yozing. Telefon orqali ham bog'lanishingiz mumkin.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4 data-translate="faq-q2">Narxlar qancha?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p data-translate="faq-a2">Narxlar xizmat turiga qarab farq qiladi. Depilatsiya 15,000 dan 120,000 so'mgacha, manikyur 50,000 dan 90,000 so'mgacha. Batafsil narxlar "Xizmatlar" bo'limida.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>Og'riqli emasmi?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Bizning mutaxassislar zamonaviy va og'riqsiz usullardan foydalanadi. Maxsus kremlar va professional texnikalar bilan og'riq minimal darajada bo'ladi.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>Qancha vaqt ketadi?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Vaqt xizmat turiga bog'liq: manikyur 1-1.5 soat, pedikyur 1.5-2 soat, depilatsiya 30 daqiqadan 2 soatgacha. Aniq vaqtni bron qilishda aytib beramiz.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madiyev Salon</h3>
+                    <p>Professional depilatsiya, manikyur va pedikyur xizmatlari. Sifat va maxfiylik kafolati.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/MaDiNa273" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="masters.html">Mutaxassislar</a></li>
+                        <li><a href="booking.html">Bron qilish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="services.html">Oyoq depilatsiyasi</a></li>
+                        <li><a href="services.html">Manikyur</a></li>
+                        <li><a href="services.html">Pedikyur</a></li>
+                        <li><a href="services.html">Yuz depilatsiyasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 778 11 61</p>
+                    <p><i class="fab fa-telegram"></i> @MaDiNa273</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mirzo Ulug'bek, Toshkent</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madiyev Salon. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+     Scroll to Top Button 
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xizmatlar - Madiyev Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Madiyev Salon</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                <li><a href="services.html" class="nav-link active">Xizmatlar</a></li>
+                <li><a href="masters.html" class="nav-link">Mutaxassislar</a></li>
+                <li><a href="gallery.html" class="nav-link">Galereya</a></li>
+                <li><a href="booking.html" class="nav-link">Bron qilish</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">UZ</span>
+                    </button>
+                </div>
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="services-page-title">Bizning Xizmatlar</h1>
+            <p data-translate="services-page-subtitle">Professional depilatsiya, manikyur va pedikyur xizmatlari</p>
+        </div>
+    </section>
+
+     
+    <section class="services-page">
+        <div class="container">
+         
+            <div class="service-categories">
+                <button class="category-btn active" onclick="filterServices('all')" data-translate="category-all">Barchasi</button>
+                <button class="category-btn" onclick="filterServices('depilation')" data-translate="category-depilation">Depilatsiya</button>
+                <button class="category-btn" onclick="filterServices('manicure')" data-translate="category-manicure">Manikyur</button>
+                <button class="category-btn" onclick="filterServices('pedicure')" data-translate="category-pedicure">Pedikyur</button>
+            </div>
+
+            <div class="services-grid">
+                
+                <div class="service-card depilation">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="Oyoq depilatsiya natijasi.jpg" alt="Oyoq depilatsiyasi">
+                    </div>
+                    <div class="service-content">
+                        <h3 data-translate="service-legs">Oyoq Depilatsiyasi</h3>
+                        <div class="service-master">
+                            <i class="fas fa-user-md"></i>
+                            <span data-translate="master-dilbar">Dilbar Madiyeva</span>
+                        </div>
+                        <ul class="service-prices">
+                            <li>
+                                <span data-translate="legs-full">To'liq oyoq</span>
+                                <span class="price">120,000 so'm</span>
+                            </li>
+                            <li>
+                                <span data-translate="legs-half">Yarim oyoq</span>
+                                <span class="price">80,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Tizza atrofi</span>
+                                <span class="price">40,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Barmoqlar</span>
+                                <span class="price">15,000 so'm</span>
+                            </li>
+                        </ul>
+                        <div class="service-badge popular" data-translate="badge-popular">Mashhur</div>
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+                
+                <div class="service-card depilation">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-paper"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="Qo'l depilatsiya.jpg" alt="Qo'l depilatsiyasi">
+                    </div>
+                    <div class="service-content">
+                        <h3 data-translate="service-arms">Qo'l Depilatsiyasi</h3>
+                        <div class="service-master">
+                            <i class="fas fa-user-md"></i>
+                            <span data-translate="master-dilbar">Dilbar Madiyeva</span>
+                        </div>
+                        <ul class="service-prices">
+                            <li>
+                                <span data-translate="arms-full">To'liq qo'l</span>
+                                <span class="price">80,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Qo'ltiq osti</span>
+                                <span class="price">30,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Bilek</span>
+                                <span class="price">25,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Barmoqlar</span>
+                                <span class="price">10,000 so'm</span>
+                            </li>
+                        </ul>
+                        <div class="service-badge new" data-translate="badge-new">Yangi</div>
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+                
+                <div class="service-card depilation">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="Yuz depilatsiyasi.jpg" alt="Yuz depilatsiyasi">
+                    </div>
+                    <div class="service-content">
+                        <h3 data-translate="service-face">Yuz Depilatsiyasi</h3>
+                        <div class="service-master">
+                            <i class="fas fa-user-md"></i>
+                            <span data-translate="master-dilbar">Dilbar Madiyeva</span>
+                        </div>
+                        <ul class="service-prices">
+                            <li>
+                                <span data-translate="face-eyebrows">Qosh shakllantirish</span>
+                                <span class="price">25,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Lablar ustidagi tuklar</span>
+                                <span class="price">15,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Yuz to'liq</span>
+                                <span class="price">50,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Iyak</span>
+                                <span class="price">20,000 so'm</span>
+                            </li>
+                        </ul>
+                        <div class="service-badge premium" data-translate="badge-premium">Premium</div>
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+            
+
+                
+                <div class="service-card manicure">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="Manikyur natijasi.webp" alt="Manikyur">
+                    </div>
+                    <div class="service-content">
+                        <h3 data-translate="service-manicure">Manikyur</h3>
+                        <div class="service-master">
+                            <i class="fas fa-user-md"></i>
+                            <span data-translate="master-madina">Madina Mavlyanova</span>
+                        </div>
+                        <ul class="service-prices">
+                            <li>
+                                <span data-translate="manicure-classic">Klassik manikyur</span>
+                                <span class="price">50,000 so'm</span>
+                            </li>
+                            <li>
+                                <span data-translate="manicure-gel">Gel-lak manikyur</span>
+                                <span class="price">80,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Frantsuz manikyur</span>
+                                <span class="price">90,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Dizayn (naqsh)</span>
+                                <span class="price">20,000 so'm</span>
+                            </li>
+                        </ul>
+                        <div class="service-badge trending">Trend</div>
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+
+                <div class="service-card pedicure">
+                    <div class="service-icon">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                    <div class="service-image">
+                        <img src="Pedikyur natijasi.jpg" alt="Pedikyur">
+                    </div>
+                    <div class="service-content">
+                        <h3 data-translate="service-pedicure">Pedikyur</h3>
+                        <div class="service-master">
+                            <i class="fas fa-user-md"></i>
+                            <span data-translate="master-madina">Madina Mavlyanova</span>
+                        </div>
+                        <ul class="service-prices">
+                            <li>
+                                <span data-translate="pedicure-classic">Klassik pedikyur</span>
+                                <span class="price">60,000 so'm</span>
+                            </li>
+                            <li>
+                                <span data-translate="manicure-gel">Gel-lak pedikyur</span>
+                                <span class="price">90,000 so'm</span>
+                            </li>
+                            <li>
+                                <span data-translate="pedicure-spa">Spa pedikyur</span>
+                                <span class="price">120,000 so'm</span>
+                            </li>
+                            <li>
+                                <span>Oyoq massaji</span>
+                                <span class="price">40,000 so'm</span>
+                            </li>
+                        </ul>
+                        <div class="service-badge relaxing">Dam olish</div>
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madiyev Salon</h3>
+                    <p>Professional depilatsiya, manikyur va pedikyur xizmatlari. Sifat va maxfiylik kafolati.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/MaDiNa273" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="masters.html">Mutaxassislar</a></li>
+                        <li><a href="booking.html">Bron qilish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="services.html">Oyoq depilatsiyasi</a></li>
+                        <li><a href="services.html">Manikyur</a></li>
+                        <li><a href="services.html">Pedikyur</a></li>
+                        <li><a href="services.html">Yuz depilatsiyasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 788 11 61</p>
+                    <p><i class="fab fa-telegram"></i> @MaDiNa273</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mirzo Ulug'bek, Toshkent</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madiyev Salon. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+     Scroll to Top Button 
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

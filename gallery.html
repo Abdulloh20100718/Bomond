@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galereya - Madiyev Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Madiyev Salon</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                <li><a href="services.html" class="nav-link">Xizmatlar</a></li>
+                <li><a href="masters.html" class="nav-link">Mutaxassislar</a></li>
+                <li><a href="gallery.html" class="nav-link active">Galereya</a></li>
+                <li><a href="booking.html" class="nav-link">Bron qilish</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">UZ</span>
+                    </button>
+                </div>
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     Page Header 
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="gallery-page-title">Bizning Ishlar</h1>
+            <p data-translate="gallery-page-subtitle">Professional xizmatlarimizning natijalarini ko'ring</p>
+        </div>
+    </section>
+
+     Gallery Section 
+    <section class="gallery-page">
+        <div class="container">
+            <div class="gallery-filter">
+                <button class="filter-btn active" onclick="filterGallery('all')" data-translate="filter-all">Barchasi</button>
+                <button class="filter-btn" onclick="filterGallery('depilation')" data-translate="filter-depilation">Depilatsiya</button>
+                <button class="filter-btn" onclick="filterGallery('manicure')" data-translate="filter-manicure">Manikyur</button>
+                <button class="filter-btn" onclick="filterGallery('pedicure')" data-translate="filter-pedicure">Pedikyur</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item depilation" onclick="openModal(this)">
+                    <img src="Oyoq depilatsiya natijasi.jpg" alt="Oyoq depilatsiya natijasi">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Oyoq depilatsiyasi</span>
+                    </div>
+                </div>
+                <div class="gallery-item manicure" onclick="openModal(this)">
+                    <img src="Manikyur natijasi.webp" alt="Manikyur natijasi">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Gel-lak manikyur</span>
+                    </div>
+                </div>
+                <div class="gallery-item pedicure" onclick="openModal(this)">
+                    <img src="Pedikyur natijasi.jpg" alt="Pedikyur natijasi">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Spa pedikyur</span>
+                    </div>
+                </div>
+                <div class="gallery-item manicure" onclick="openModal(this)">
+                    <img src="Nail art dizayn.jpg" alt="Nail art dizayn">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Nail Art dizayn</span>
+                    </div>
+                </div>
+                <div class="gallery-item depilation" onclick="openModal(this)">
+                    <img src="Qo'l depilatsiya.jpg" alt="Qo'l depilatsiya">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Qo'l depilatsiyasi</span>
+                    </div>
+                </div>
+                <div class="gallery-item pedicure" onclick="openModal(this)">
+                    <img src="Klassik pedikyur.jpg" alt="Klassik pedikyur">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Klassik pedikyur</span>
+                    </div>
+                </div>
+                <div class="gallery-item manicure" onclick="openModal(this)">
+                    <img src="Frantsuz manikyur.jpg" alt="Frantsuz manikyur">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Frantsuz manikyur</span>
+                    </div>
+                </div>
+                   <div class="gallery-item manicure" onclick="openModal(this)">
+                    <img src="Yaponskiy manikyur.jpg" alt="Yaponskiy manikyur">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Yaponskiy manikyur</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Modal for Gallery 
+    <div id="galleryModal" class="modal" onclick="closeModal()">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div class="modal-caption" id="modalCaption"></div>
+    </div>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madiyev Salon</h3>
+                    <p>Professional depilatsiya, manikyur va pedikyur xizmatlari. Sifat va maxfiylik kafolati.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/MaDiNa273" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="masters.html">Mutaxassislar</a></li>
+                        <li><a href="booking.html">Bron qilish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="services.html">Oyoq depilatsiyasi</a></li>
+                        <li><a href="services.html">Manikyur</a></li>
+                        <li><a href="services.html">Pedikyur</a></li>
+                        <li><a href="services.html">Yuz depilatsiyasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 788 11 61</p>
+                    <p><i class="fab fa-telegram"></i> @MaDiNa273</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mirzo Ulug'bek, Toshkent</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madiyev Salon. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+     Scroll to Top Button 
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+Klassik pedikyur

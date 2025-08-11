@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutaxassislar - Madiyev Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Madiyev Salon</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                <li><a href="services.html" class="nav-link">Xizmatlar</a></li>
+                <li><a href="masters.html" class="nav-link active">Mutaxassislar</a></li>
+                <li><a href="gallery.html" class="nav-link">Galereya</a></li>
+                <li><a href="booking.html" class="nav-link">Bron qilish</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">UZ</span>
+                    </button>
+                </div>
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     Page Header 
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="masters-page-title">Bizning Mutaxassislar</h1>
+            <p data-translate="masters-page-subtitle">Professional va tajribali mutaxassislar bilan tanishing</p>
+        </div>
+    </section>
+
+     Masters Section 
+    <section class="masters-page">
+        <div class="container">
+            <div class="masters-grid">
+                <div class="master-card">
+                    <div class="master-image">
+                        <img src="/placeholder.svg?height=400&width=300" alt="Dilbar Madiyeva">
+                        <div class="master-overlay">
+                            <div class="master-social">
+                                <a href="https://t.me/MaDiNa273" class="social-link">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="master-info">
+                        <h3 data-translate="master-dilbar">Dilbar Madiyeva</h3>
+                        <p class="master-title" data-translate="master-depilation">Depilatsiya Mutaxassisi</p>
+                        <p class="master-experience" data-translate="experience-10">10 yillik tajriba</p>
+                        <p class="master-description">Barcha turdagi depilatsiya xizmatlarida mutaxassis. Og'riqsiz va xavfsiz usullar bilan ishlaydi. Har bir mijozga individual yondashuv.</p>
+                        
+                        <div class="master-skills">
+                            <h4>Mutaxassisligi:</h4>
+                            <div class="skills-list">
+                                <span class="skill-tag">Oyoq depilatsiya</span>
+                                <span class="skill-tag">Yuz depilatsiya</span>
+                                <span class="skill-tag">Bikini depilatsiya</span>
+                                <span class="skill-tag">Qo'l depilatsiya</span>
+                            </div>
+                        </div>
+                        
+                        <div class="master-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">5.0 (9550+ sharh)</span>
+                        </div>
+
+                        <div class="master-achievements">
+                            <div class="achievement">
+                                <i class="fas fa-certificate"></i>
+                                <span>Sertifikatlangan mutaxassis</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-award"></i>
+                                <span>Xalqaro kurslar</span>
+                            </div>
+                        </div>
+
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+                
+                <div class="master-card">
+                    <div class="master-image">
+                        <img src="/placeholder.svg?height=400&width=300" alt="Madina Mavlyanova">
+                        <div class="master-overlay">
+                            <div class="master-social">
+                                <a href="https://t.me/MaDiNa273" class="social-link">
+                                    <i class="fab fa-telegram"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="master-info">
+                        <h3 data-translate="master-madina">Madina Mavlyanova</h3>
+                        <p class="master-title" data-translate="master-nails">Manikyur & Pedikyur Mutaxassisi</p>
+                        <p class="master-experience" data-translate="experience-7"> 7 yillik tajriba</p>
+                        <p class="master-description">Manikyur va pedikyur sohasida professional. Zamonaviy dizayn va sifatli xizmat. Har qanday murakkablikdagi nail art.</p>
+                        
+                        <div class="master-skills">
+                            <h4>Mutaxassisligi:</h4>
+                            <div class="skills-list">
+                                <span class="skill-tag">Klassik manikyur</span>
+                                <span class="skill-tag">Gel-lak</span>
+                                <span class="skill-tag">Pedikyur</span>
+                                <span class="skill-tag">Nail Art</span>
+                            </div>
+                        </div>
+                        
+                        <div class="master-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">5.0 (4000+ sharh)</span>
+                        </div>
+
+                        <div class="master-achievements">
+                            <div class="achievement">
+                                <i class="fas fa-certificate"></i>
+                                <span>Sertifikatlangan mutaxassis</span>
+                            </div>
+                            <div class="achievement">
+                                <i class="fas fa-palette"></i>
+                                <span>Nail Art mutaxassisi</span>
+                            </div>
+                        </div>
+
+                        <a href="booking.html" class="btn btn-primary" data-translate="hero-book">Bron qilish</a>
+                    </div>
+                </div>
+            </div>
+
+             Testimonials 
+            <div class="testimonials-section">
+                <h2 class="section-title" data-translate="testimonials-title">Mijozlar fikri</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-translate="testimonial-1">"Dilbar opa juda professional! Hech qanday og'riq his qilmadim. Natija ajoyib!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <strong>Malika</strong>
+                                    <span>25 yosh</span>
+                                </div>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-translate="testimonial-2">"Madina opaning qo'llari oltin! Manikyurim har doim mukammal chiqadi. Rahmat!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <strong>Sevara</strong>
+                                    <span>30 yosh</span>
+                                </div>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p data-translate="testimonial-3">"Eng yaxshi salon! Ikkala mutaxassis ham juda mehribon va professional."</p>
+                            <div class="testimonial-author">
+                                <div class="author-info">
+                                    <strong>Nilufar</strong>
+                                    <span>28 yosh</span>
+                                </div>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madiyev Salon</h3>
+                    <p>Professional depilatsiya, manikyur va pedikyur xizmatlari. Sifat va maxfiylik kafolati.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/MaDiNa273" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="masters.html">Mutaxassislar</a></li>
+                        <li><a href="booking.html">Bron qilish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="services.html">Oyoq depilatsiyasi</a></li>
+                        <li><a href="services.html">Manikyur</a></li>
+                        <li><a href="services.html">Pedikyur</a></li>
+                        <li><a href="services.html">Yuz depilatsiyasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 788 11 61</p>
+                    <p><i class="fab fa-telegram"></i> @MaDiNa273</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mirzo Ulug'bek, Toshkent</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madiyev Salon. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+     Scroll to Top Button 
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

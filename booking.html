@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bron qilish - Madiyev Salon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Madiyev Salon</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Bosh sahifa</a></li>
+                <li><a href="services.html" class="nav-link">Xizmatlar</a></li>
+                <li><a href="masters.html" class="nav-link">Mutaxassislar</a></li>
+                <li><a href="gallery.html" class="nav-link">Galereya</a></li>
+                <li><a href="booking.html" class="nav-link active">Bron qilish</a></li>
+                <li><a href="contact.html" class="nav-link">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="currentLang">UZ</span>
+                    </button>
+                </div>
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+     Page Header 
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="booking-page-title">Bron Qilish</h1>
+            <p data-translate="booking-page-subtitle">Qulay vaqtda professional xizmat olish uchun bron qiling</p>
+        </div>
+    </section>
+
+     Booking Section 
+    <section class="booking-page">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <h3 data-translate="booking-why-title">Nima uchun bizni tanlash kerak?</h3>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> <span data-translate="booking-feature-1">Professional mutaxassislar</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="booking-feature-2">Zamonaviy texnologiyalar</span></li>
+                        <li><i class="fas fa-check"></i> <span data-translate="booking-feature-3">Steril va xavfsiz muhit</span></li>
+                        <li><i class="fas fa-check"></i> Professional mutaxassislar</li>
+                        <li><i class="fas fa-check"></i> Zamonaviy texnologiyalar</li>
+                        <li><i class="fas fa-check"></i> Steril va xavfsiz muhit</li>
+                        <li><i class="fas fa-check"></i> Individual konsultatsiya</li>
+                        <li><i class="fas fa-check"></i> Qulay narxlar</li>
+                        <li><i class="fas fa-check"></i> Tez va sifatli xizmat</li>
+                    </ul>
+                    
+                    <div class="booking-testimonial">
+                        <div class="testimonial-content">
+                            <p>"Dilbar opa va Madina opa juda professional! Hech qanday og'riq his qilmadim. Natija ajoyib!"</p>
+                            <div class="testimonial-author">
+                                <strong>- Malika, 25 yosh</strong>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info">
+                        <h4>Tezkor aloqa</h4>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+998 90 123 45 67</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <span>@MaDiNa273</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-header">
+                        <h3 data-translate="form-title">Bron qilish</h3>
+                        <p data-translate="form-subtitle">Ma'lumotlaringizni to'ldiring</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="name" data-translate="form-name">Ismingiz *</label>
+                        <input type="text" id="name" name="name" required>
+                        <i class="fas fa-user"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone" data-translate="form-phone">Telefon raqam *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+998 XX XXX XX XX">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service" data-translate="form-service">Xizmat turi *</label>
+                        <select id="service" name="service" required onchange="updateMaster()">
+                            <option value="">Xizmatni tanlang</option>
+                            <optgroup label="Depilatsiya (Dilbar Madiyeva)">
+                                <option value="oyoq-toliq" data-master="dilbar">To'liq oyoq - 120,000 so'm</option>
+                                <option value="oyoq-yarim" data-master="dilbar">Yarim oyoq - 80,000 so'm</option>
+                                <option value="qol-toliq" data-master="dilbar">To'liq qo'l - 80,000 so'm</option>
+                                <option value="qosh" data-master="dilbar">Qosh shakllantirish - 25,000 so'm</option>
+                                <option value="bikini-klassik" data-master="dilbar">Klassik bikini - 60,000 so'm</option>
+                            </optgroup>
+                            <optgroup label="Manikyur & Pedikyur (Madina Mavlyanova)">
+                                <option value="manikyur-klassik" data-master="madina">Klassik manikyur - 50,000 so'm</option>
+                                <option value="manikyur-gel" data-master="madina">Gel-lak manikyur - 80,000 so'm</option>
+                                <option value="pedikyur-klassik" data-master="madina">Klassik pedikyur - 60,000 so'm</option>
+                                <option value="pedikyur-spa" data-master="madina">Spa pedikyur - 120,000 so'm</option>
+                            </optgroup>
+                        </select>
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="master">Mutaxassis *</label>
+                        <select id="master" name="master" required>
+                            <option value="">Xizmatni avval tanlang</option>
+                            <option value="dilbar">Dilbar Madiyeva (Depilatsiya)</option>
+                            <option value="madina">Madina Mavlyanova (Manikyur/Pedikyur)</option>
+                        </select>
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Sana *</label>
+                            <input type="date" id="date" name="date" required>
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Vaqt *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Vaqtni tanlang</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                            </select>
+                            <i class="fas fa-clock"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Qo'shimcha ma'lumot</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Maxsus talablar, allergiya haqida ma'lumot..."></textarea>
+                        <i class="fas fa-comment"></i>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <label for="privacy">Shaxsiy ma'lumotlarni qayta ishlashga roziman</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text" data-translate="form-submit">Bron qilish</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            Yuborilmoqda...
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madiyev Salon</h3>
+                    <p>Professional depilatsiya, manikyur va pedikyur xizmatlari. Sifat va maxfiylik kafolati.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/MaDiNa273" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh sahifa</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="masters.html">Mutaxassislar</a></li>
+                        <li><a href="booking.html">Bron qilish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="services.html">Oyoq depilatsiyasi</a></li>
+                        <li><a href="services.html">Manikyur</a></li>
+                        <li><a href="services.html">Pedikyur</a></li>
+                        <li><a href="services.html">Yuz depilatsiyasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p><i class="fas fa-phone"></i> +998 90 788 11 61</p>
+                    <p><i class="fab fa-telegram"></i> @MaDiNa273</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mirzo Ulug'bek, Toshkent</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madiyev Salon. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+     Success/Error Messages 
+    <div id="messageContainer"></div>
+
+     Scroll to Top Button 
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
